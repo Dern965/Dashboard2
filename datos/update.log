@@ -16713,3 +16713,88 @@
 2026-12-04 21:32:43,748 [INFO]   Tickers con error:    1
 2026-12-04 21:32:43,748 [INFO]   Filas nuevas totales: 33
 2026-12-04 21:32:43,748 [INFO] ──────────────────────────────────────────────────
+2026-12-08 03:04:47,470 [INFO] ============================================================
+2026-12-08 03:04:47,470 [INFO]   ACTUALIZACIÓN DIARIA DE DATOS — 2026-12-08 03:04 UTC
+2026-12-08 03:04:47,470 [INFO] ============================================================
+2026-12-08 03:04:47,470 [INFO] Leyendo CSV existente: datos/market_prices.csv
+2026-12-08 03:04:47,546 [INFO] Tickers detectados: 34
+2026-12-08 03:04:47,567 [INFO] Fecha hoy (CDMX): 2026-12-07
+2026-12-08 03:04:47,567 [INFO]   [AC_MX] Descargando desde 2026-12-05 → AC.MX
+2026-12-08 03:04:48,231 [INFO]   [AC_MX] +1 filas nuevas ✓
+2026-12-08 03:04:49,031 [INFO]   [ALPEKA_MX] Descargando desde 2026-12-05 → ALPEKA.MX
+2026-12-08 03:04:49,253 [INFO]   [ALPEKA_MX] +1 filas nuevas ✓
+2026-12-08 03:04:50,054 [INFO]   [ALSEA_MX] Descargando desde 2026-12-05 → ALSEA.MX
+2026-12-08 03:04:50,289 [INFO]   [ALSEA_MX] +1 filas nuevas ✓
+2026-12-08 03:04:51,089 [INFO]   [AMXB_MX] Descargando desde 2026-12-05 → AMXB.MX
+2026-12-08 03:04:51,322 [INFO]   [AMXB_MX] +1 filas nuevas ✓
+2026-12-08 03:04:52,122 [INFO]   [ASURB_MX] Descargando desde 2026-12-05 → ASURB.MX
+2026-12-08 03:04:52,343 [INFO]   [ASURB_MX] +1 filas nuevas ✓
+2026-12-08 03:04:53,144 [INFO]   [BBAJIOO_MX] Descargando desde 2026-12-05 → BBAJIOO.MX
+2026-12-08 03:04:53,352 [INFO]   [BBAJIOO_MX] +1 filas nuevas ✓
+2026-12-08 03:04:54,152 [INFO]   [BIMBOA_MX] Descargando desde 2026-12-05 → BIMBOA.MX
+2026-12-08 03:04:54,391 [INFO]   [BIMBOA_MX] +1 filas nuevas ✓
+2026-12-08 03:04:55,192 [INFO]   [BOLSAA_MX] Descargando desde 2026-12-05 → BOLSAA.MX
+2026-12-08 03:04:55,473 [INFO]   [BOLSAA_MX] +1 filas nuevas ✓
+2026-12-08 03:04:56,273 [INFO]   [CEMEXCPO_MX] Descargando desde 2026-12-05 → CEMEXCPO.MX
+2026-12-08 03:04:56,497 [INFO]   [CEMEXCPO_MX] +1 filas nuevas ✓
+2026-12-08 03:04:57,298 [INFO]   [CUERVO_MX] Descargando desde 2026-12-05 → CUERVO.MX
+2026-12-08 03:04:57,505 [INFO]   [CUERVO_MX] +1 filas nuevas ✓
+2026-12-08 03:04:58,305 [INFO]   [ELEKTRA_MX] Descargando desde 2026-04-28 → ELEKTRA.MX
+2026-12-08 03:04:58,910 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ELEKTRA.MX"}}}
+2026-12-08 03:04:59,100 [ERROR] $ELEKTRA.MX: possibly delisted; no timezone found
+2026-12-08 03:04:59,101 [WARNING]   [ELEKTRA_MX] Sin datos nuevos
+2026-12-08 03:04:59,901 [INFO]   [FEMSAUBD_MX] Descargando desde 2026-12-05 → FEMSAUBD.MX
+2026-12-08 03:05:00,154 [INFO]   [FEMSAUBD_MX] +1 filas nuevas ✓
+2026-12-08 03:05:00,955 [INFO]   [GAPB_MX] Descargando desde 2026-12-05 → GAPB.MX
+2026-12-08 03:05:01,283 [INFO]   [GAPB_MX] +1 filas nuevas ✓
+2026-12-08 03:05:02,083 [INFO]   [GCARSOA1_MX] Descargando desde 2026-12-05 → GCARSOA1.MX
+2026-12-08 03:05:02,308 [INFO]   [GCARSOA1_MX] +1 filas nuevas ✓
+2026-12-08 03:05:03,108 [INFO]   [GCC_MX] Descargando desde 2026-12-05 → GCC.MX
+2026-12-08 03:05:03,344 [INFO]   [GCC_MX] +1 filas nuevas ✓
+2026-12-08 03:05:04,145 [INFO]   [GFINBURO_MX] Descargando desde 2026-12-05 → GFINBURO.MX
+2026-12-08 03:05:04,363 [INFO]   [GFINBURO_MX] +1 filas nuevas ✓
+2026-12-08 03:05:05,163 [INFO]   [GFNORTEO_MX] Descargando desde 2026-12-05 → GFNORTEO.MX
+2026-12-08 03:05:05,388 [INFO]   [GFNORTEO_MX] +1 filas nuevas ✓
+2026-12-08 03:05:06,189 [INFO]   [GMEXICOB_MX] Descargando desde 2026-12-05 → GMEXICOB.MX
+2026-12-08 03:05:06,432 [INFO]   [GMEXICOB_MX] +1 filas nuevas ✓
+2026-12-08 03:05:07,232 [INFO]   [GRUMAB_MX] Descargando desde 2026-12-05 → GRUMAB.MX
+2026-12-08 03:05:07,452 [INFO]   [GRUMAB_MX] +1 filas nuevas ✓
+2026-12-08 03:05:08,252 [INFO]   [KIMBERA_MX] Descargando desde 2026-12-05 → KIMBERA.MX
+2026-12-08 03:05:08,489 [INFO]   [KIMBERA_MX] +1 filas nuevas ✓
+2026-12-08 03:05:09,289 [INFO]   [KOFUBL_MX] Descargando desde 2026-12-05 → KOFUBL.MX
+2026-12-08 03:05:09,510 [INFO]   [KOFUBL_MX] +1 filas nuevas ✓
+2026-12-08 03:05:10,310 [INFO]   [LABB_MX] Descargando desde 2026-12-05 → LABB.MX
+2026-12-08 03:05:10,517 [INFO]   [LABB_MX] +1 filas nuevas ✓
+2026-12-08 03:05:11,318 [INFO]   [LIVEPOLC-1_MX] Descargando desde 2026-12-05 → LIVEPOLC-1.MX
+2026-12-08 03:05:11,544 [INFO]   [LIVEPOLC-1_MX] +1 filas nuevas ✓
+2026-12-08 03:05:12,344 [INFO]   [MEGACPO_MX] Descargando desde 2026-12-05 → MEGACPO.MX
+2026-12-08 03:05:12,569 [INFO]   [MEGACPO_MX] +1 filas nuevas ✓
+2026-12-08 03:05:13,369 [INFO]   [OMAB_MX] Descargando desde 2026-12-05 → OMAB.MX
+2026-12-08 03:05:13,604 [INFO]   [OMAB_MX] +1 filas nuevas ✓
+2026-12-08 03:05:14,404 [INFO]   [ORBIA_MX] Descargando desde 2026-12-05 → ORBIA.MX
+2026-12-08 03:05:14,627 [INFO]   [ORBIA_MX] +1 filas nuevas ✓
+2026-12-08 03:05:15,427 [INFO]   [PE&OLES_MX] Descargando desde 2026-12-05 → PE&OLES.MX
+2026-12-08 03:05:15,782 [INFO]   [PE&OLES_MX] +1 filas nuevas ✓
+2026-12-08 03:05:16,582 [INFO]   [PINFRAL_MX] Descargando desde 2026-12-05 → PINFRAL.MX
+2026-12-08 03:05:16,810 [INFO]   [PINFRAL_MX] +1 filas nuevas ✓
+2026-12-08 03:05:17,610 [INFO]   [Q_MX] Descargando desde 2026-12-05 → Q.MX
+2026-12-08 03:05:17,826 [INFO]   [Q_MX] +1 filas nuevas ✓
+2026-12-08 03:05:18,627 [INFO]   [RA_MX] Descargando desde 2026-12-05 → RA.MX
+2026-12-08 03:05:18,850 [INFO]   [RA_MX] +1 filas nuevas ✓
+2026-12-08 03:05:19,650 [INFO]   [TLEVISACPO_MX] Descargando desde 2026-12-05 → TLEVISACPO.MX
+2026-12-08 03:05:19,970 [INFO]   [TLEVISACPO_MX] +1 filas nuevas ✓
+2026-12-08 03:05:20,770 [INFO]   [VESTA_MX] Descargando desde 2026-12-05 → VESTA.MX
+2026-12-08 03:05:20,998 [INFO]   [VESTA_MX] +1 filas nuevas ✓
+2026-12-08 03:05:21,798 [INFO]   [VOLARA_MX] Descargando desde 2026-12-05 → VOLARA.MX
+2026-12-08 03:05:21,991 [INFO]   [VOLARA_MX] +1 filas nuevas ✓
+2026-12-08 03:05:22,792 [INFO]   [WALMEX_MX] Descargando desde 2026-12-05 → WALMEX.MX
+2026-12-08 03:05:23,017 [INFO]   [WALMEX_MX] +1 filas nuevas ✓
+2026-12-08 03:05:24,588 [INFO] 
+✅ CSV actualizado: datos/market_prices.csv  (185,502 filas totales, +33 nuevas)
+2026-12-08 03:05:24,593 [INFO] 
+── Resumen ──────────────────────────────────────
+2026-12-08 03:05:24,593 [INFO]   Tickers actualizados: 33
+2026-12-08 03:05:24,593 [INFO]   Tickers sin cambios:  0
+2026-12-08 03:05:24,593 [INFO]   Tickers con error:    1
+2026-12-08 03:05:24,593 [INFO]   Filas nuevas totales: 33
+2026-12-08 03:05:24,593 [INFO] ──────────────────────────────────────────────────
